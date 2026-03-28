@@ -1,0 +1,19 @@
+{
+  "youtube_channels": [
+    "@canalexemplo",
+    "@outrocanal"
+  ],
+  "twitter_accounts": [
+    "@contaexemplo",
+    "@outraconta"
+  ],
+  "tom_de_voz": "educativo",
+  "num_ideias": 5,
+  "youtube_max_videos": 10,
+  "youtube_days_back": 30,
+  "twitter_max_tweets": 20,
+  "twitter_days_back": 7,
+  "gerar_scripts": true,
+  "duracao_script": "8-12 minutos",
+  "output_dir": "./vibe-output"
+}
